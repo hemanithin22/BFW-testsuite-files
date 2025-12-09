@@ -1,0 +1,21 @@
+accountMsisdn,productId,serviceName,circleCode,parameter,acntSubId,remarks,connectionType,reasonArray,bscode=CEL123
+1311080792,,Subs Controlled Bar of All MOC,BD,TRUE,113849346,finished,PREPAID,Sim Found
+1311080793,100014,Subs Controlled Bar of Roaming MO,DH,FALSE,113849347,not finished,POSTPAID,Network Congestion Detected
+1311080794,100013,Subs Controlled Bar of OffNet MOC,KL,TRUE,113849348,finished,POSTPAID,Service Activated Without Error
+1311080795,100011,Subs Controlled Bar of All Data,BG,TRUE,113849349,not finished,PREPAID,Validation Failed at Backend
+1311080796,100012,Subs Controlled Bar of Roaming MOC,SY,TRUE,113849350,not finished,POSTPAID,Subscriber Profile Locked
+1311080797,100010,Subs Controlled Bar of OnNet MOC,BD,FALSE,113849351,finished,POSTPAID,Provisioning Completed
+1311080798,100014,Subs Controlled Bar of All SMS,DH,TRUE,113849352,not finished,PREPAID,Invalid Input Parameters
+1311080799,100013,Subs Controlled Bar of All MOC,KL,TRUE,113849353,finished,POSTPAID,Request Executed Successfully
+1311080800,100011,Subs Controlled Bar of Roaming MO,BG,TRUE,113849354,not finished,POSTPAID,Charging System Rejected Request
+1311080801,100012,Subs Controlled Bar of OffNet MOC,SY,FALSE,113849355,finished,PREPAID,Action Completed As Requested
+1311080802,100010,Subs Controlled Bar of All Data,BD,TRUE,113849356,not finished,POSTPAID,Insufficient Subscriber Information
+1311080803,100014,Subs Controlled Bar of Roaming MOC,DH,FALSE,113849357,not finished,POSTPAID,Dependency Check Failed
+1311080804,100013,Subs Controlled Bar of OnNet MOC,KL,TRUE,113849358,finished,PREPAID,Service Status Updated Successfully
+1311080805,100011,Subs Controlled Bar of All SMS,BG,TRUE,113849359,not finished,POSTPAID,User Not Authorized
+1311080806,100012,Subs Controlled Bar of All MOC,SY,TRUE,113849360,finished,POSTPAID,Operation Completed Without Issues
+1311080807,100010,Subs Controlled Bar of Roaming MO,BD,TRUE,113849361,not finished,PREPAID,System Could Not Process
+1311080808,100014,Subs Controlled Bar of OffNet MOC,DH,FALSE,113849362,finished,POSTPAID,Subscriber Update Successful
+1311080809,100013,Subs Controlled Bar of All Data,KL,TRUE,113849363,not finished,POSTPAID,Timeout From External System
+1311080810,100011,Subs Controlled Bar of Roaming MOC,BG,TRUE,113849364,not finished,PREPAID,Missing Mandatory Fields
+1311080811,100012,Subs Controlled Bar of OnNet MOC,SY,TRUE,113849365,finished,POSTPAID,All Steps Executed Successfully
